@@ -1,0 +1,359 @@
+@import url(../main.css);
+@import url(./style-login.css);
+
+
+
+/* Registration layout */
+
+body.bg {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* Dog */
+
+.bg-img-dog-register {
+    position: absolute;
+    z-index: 1;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+
+    pointer-events: none;
+}
+
+.bg-img-dog-register img {
+    display: flex;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: left bottom;
+
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+
+
+.login-container {
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: auto;
+}
+
+.forms-register {
+    position: relative;
+    z-index: 2;
+
+    width: 40em;
+    max-width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 45px 38px 48px;
+    margin: 45px 70px 45px 15px;
+
+    background-color: var(--color-bg-primary);
+    border-radius: var(--border-radius-medium);
+
+    box-shadow: 0 5px 28px rgba(0, 0, 0, 0.24);
+}
+
+/* Logo */
+
+.forms-register .logo {
+    display: block;
+
+    width: 110px;
+    height: 85px;
+
+    margin-bottom: var(--spacing-3);
+
+    object-fit: contain;
+    user-select: none;
+}
+
+/* Welcome heading */
+
+.forms-register .welcome-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    margin-bottom: 35px;
+
+    white-space: nowrap;
+}
+
+.forms-register .welcome-title h1 {
+    width: auto;
+    margin: 0;
+    padding: 0;
+
+    color: var(--color-text-primary);
+
+    font-family: var(--font-family-Luckiest-guy);
+    font-size: 48px;
+    font-weight: var(--font-weight-black);
+
+    line-height: 1;
+    text-align: center;
+}
+
+.forms-register .welcome-title .bone {
+    display: block;
+
+    width: 42px;
+    height: 42px;
+
+    margin: 0 2px;
+
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Form fields */
+
+.forms-register form {
+    width: 100%;
+}
+
+
+.forms-register button[type="submit"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 42px;
+
+    padding: 10px 16px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: var(--color-bg-secondary);
+    color: var(--color-text-inverse);
+
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-bold);
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.forms-register button[type="submit"]:hover {
+    background-color: var(--color-action-hover);
+}
+
+.forms-register button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+.forms-register button[type="submit"]:focus-visible {
+    outline: var(--border-width-medium) solid var(--color-action-primary);
+    outline-offset: 3px;
+}
+
+.fa-circle-check{
+    font-size: var(--font-size-12);
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .forms-register .welcome-title {
+        margin-bottom: 28px;
+    }
+
+    .forms-register .welcome-title h1 {
+        font-size: 36px;
+    }
+
+    .forms-register .welcome-title .bone {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Small screens */
+
+@media (max-width: 380px) {
+    .forms-register .welcome-title h1 {
+        font-size: 29px;
+    }
+
+    .forms-register .welcome-title .bone {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+
+
+/* Notebook */
+@media (min-width:1210px) and (max-width: 1440px){
+     .forms-register {
+        width: 30em;
+
+        padding: 30px 2px 35px 5px;
+        margin: 25px 5px 25px 1px;
+    } 
+
+    /* Logo */
+
+    .forms-register .logo {
+        width: 90px;
+        height: 70px;
+
+        margin-bottom: var(--spacing-2);
+    }
+
+    /* Welcome heading */
+
+    .forms-register .welcome-title {
+        margin-bottom: 25px;
+    }
+
+    .forms-register .welcome-title h1 {
+        font-size: 40px;
+    }
+
+    .forms-register .welcome-title .bone {
+        width: 36px;
+        height: 36px;
+    }
+
+    /* Form fields */
+
+    .forms-register form {
+        width: 100%;
+    }
+
+    .forms-register button[type="submit"] {
+        min-height: 38px;
+
+        padding: 8px 14px;
+
+        font-size: var(--font-size-16);
+    } 
+
+    /* Dog background */
+
+    .bg-img-dog-register img {
+        object-position: left bottom;
+        object-fit: contain;
+        height: 90%;
+        width: 100%;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1200px) {
+
+    .forms-register {
+        width: 30em;
+
+        padding: 30px 2px 35px 5px;
+        margin: 25px 5px 25px 1px;
+    } 
+
+    /* Logo */
+
+    .forms-register .logo {
+        width: 90px;
+        height: 70px;
+
+        margin-bottom: var(--spacing-2);
+    }
+
+    /* Welcome heading */
+
+    .forms-register .welcome-title {
+        margin-bottom: 25px;
+    }
+
+    .forms-register .welcome-title h1 {
+        font-size: 40px;
+    }
+
+    .forms-register .welcome-title .bone {
+        width: 36px;
+        height: 36px;
+    }
+
+    /* Form fields */
+
+    .forms-register form {
+        width: 100%;
+    }
+
+    .forms-register button[type="submit"] {
+        min-height: 38px;
+
+        padding: 8px 14px;
+
+        font-size: var(--font-size-16);
+    } 
+
+    /* Dog background */
+
+    .bg-img-dog-register img {
+        object-position: left bottom;
+        object-fit: contain;
+        height: 74%;
+        width: 100%;
+    }
+} 
+
+/* Short notebook */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+    .bg-img-dog-register{
+        display: flex;
+        justify-content: end;
+        align-items: end;
+    }
+
+    .forms-register {
+        padding: 22px 32px 25px;
+        margin: 15px 1px;
+    }
+
+    .forms-register .logo {
+        width: 75px;
+        height: 60px;
+
+        margin-bottom: 8px;
+    }
+
+    .forms-register .welcome-title {
+        margin-bottom: 18px;
+    }
+
+    .forms-register .welcome-title h1 {
+        font-size: 36px;
+    }
+
+    .forms-register .welcome-title .bone {
+        width: 32px;
+        height: 32px;
+    }
+} 

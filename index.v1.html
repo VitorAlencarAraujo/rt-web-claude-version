@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RestTail | Clínica veterinária, pet shop e banho e tosa</title>
+    <meta name="description" content="Clínica veterinária, pet shop, banho e tosa e planos de cuidado para o seu pet, em um só lugar.">
+    <meta name="theme-color" content="#299B95">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%2790%27 font-size=%2790%27%3E🐾%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=League+Spartan:wght@600..900&family=Grandstander:wght@700..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/styles/main.css">
+    <link rel="stylesheet" href="./src/styles/system.css">
+    <link rel="stylesheet" href="./src/styles/motion.css">
+    <script>document.documentElement.classList.add("js");addEventListener("DOMContentLoaded",()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.classList.add("is-ready"))));setTimeout(()=>document.documentElement.classList.add("is-ready"),2500)</script>
+
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/choices.js@11.2.4/public/assets/styles/choices.min.css">
+    
+</head>
+<body>
+    <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+    <header class="header" id="header">
+        <div class="header-container">
+
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <img src="./src/assets/images/hero/logo-full.jpg" alt="RestTail" draggable="false">
+            </a>
+
+            <!-- Menu -->
+            <nav class="menu" id="menu">
+                <a href="#inicio" class="active">Início</a>
+                <a href="#agendar">Clínica</a>
+                <a href="#petshop">Pet Shop</a>
+                <a href="#planos">Planos</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <!-- actions -->
+            <div class="actions">
+
+                <a href="#agendar" class="btn-header-cta">Agendar consulta</a>
+
+                <button class="btn-search">
+                    <span><i class="fa-solid fa-magnifying-glass" style="color: #288d89;" aria-hidden="true"></i></span>
+                </button>
+
+                <button class="btn-cart">
+                    <i class="fa-solid fa-cart-shopping" style="color: #ffffff;" aria-hidden="true"></i>
+                </button>
+
+                <a class="btn-login" href="./src/pages/login.html"><span class="user-icon"><i class="fa-solid fa-user" aria-hidden="true"></i></span> Entrar</a>
+
+            </div>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- hero -->
+
+    <section class="hero" id="inicio">
+        <div class="hero-container">
+
+            <!-- content -->
+            <div class="hero-content">
+
+                <p class="hero-welcome">
+                    Olá, Bem vindo!
+                </p>
+
+                <h1 class="hero-title" aria-label="Seu pet"><span class="line" aria-hidden="true"><span>SEU</span></span><span class="line" aria-hidden="true"><span>PET</span></span></h1>
+
+                <h2 class="hero-subtitle">
+                    NOSSA PRIORIDADE
+                </h2>
+
+                <p class="hero-description">
+                    Tudo o que seu pet precisa em um só lugar,<br>
+                    com cuidado, saúde e carinho.
+                </p>
+
+                <!-- Botões -->
+                <div class="hero-actions">
+                    <a href="#petshop" class="btn-primary">
+                        Pet shop
+                    </a>
+
+                    <a href="#servicos" class="btn-secondary">
+                        Nossos serviços!
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- ilustrations -->
+            <div class="hero-image">
+
+                    <!-- Formas decorativas -->
+                <div class="hero-shape">
+                    <div class="hero-shadow"></div>
+                </div>    
+                <img src="./src/assets/images/hero/hero.png" alt="Cachorro com flores e produtos para pets" draggable="false">
+                
+                
+                <!-- Card: Tigela -->
+                <div class="product-card card-bowl">
+                    <div class="product-icon"><img src="./src/assets/images/icon/bowl.svg" alt=""></div>
+                    <p>Tigela</p>
+                    <a href="#" class="product-button">Comprar</a>
+                </div>
+
+                <!-- Card: Ossinho -->
+                <div class="product-card card-bone">
+                    <div class="product-icon"><i class="fa-solid fa-bone" aria-hidden="true"></i></div>
+                    <p>Ossinho</p>
+                    <a href="#" class="product-button">Comprar</a>
+                </div>
+
+                <!-- Card: Coleira -->
+                <div class="product-card card-collar">
+                    <div class="product-icon"><i class="fa-solid fa-dog" aria-hidden="true"></i></div>
+                    <p>Coleira</p>
+                    <a href="#" class="product-button">Comprar</a>
+                </div>
+
+                <div class="hero-balls"><img src="./src/assets/images/hero/hero-balls.png" alt=""></div>
+                    
+            </div>
+    </section>
+
+    <section class="services" id="servicos">
+        <div class="services-container">
+
+            <div class="services-content">
+
+                <div class="hero-form">
+                    <img src="./src/assets/images/our-services/hero-form.png" alt="Forma abstrata na cor azul claro para decoração">
+                </div>
+                <div class="services-title">
+                    <p class="services-eyebrow">Nossos serviços</p>
+                    <h2>Tudo o que o seu pet precisa</h2>
+                </div>
+
+                <div class="services-description">
+                    <p>
+                        Do banho e tosa à consulta veterinária,
+                        oferecemos serviços completos para o bem-estar
+                        e a felicidade do seu pet.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="services-links">
+
+
+                <!-- ------------ PET SHOP CARD ------------ -->
+                <div class="services-row services-row-top">
+                    <article class="service-card pet-shop">
+                        <img
+                            draggable="false"
+                            class="pet-shop-background"
+                            src="./src/assets/images/our-services/petShop-background.png"
+                            alt=""
+                        >
+
+                        <img
+                            draggable="false"
+                            class="pet-shop-dog"
+                            src="./src/assets/images/our-services/pet-shop-dog.webp"
+                            alt="Cachorro ao lado de um pote de ração e brinquedos"
+                        >
+
+                        <div class="service-card-content pet-shop-content">
+                            <div class="service-card-title pet-shop-title">
+                                <div class="service-card-icon pet-shop-icon">
+                                    <i class="fa-solid fa-bone" style="color: #509f96;" aria-hidden="true"></i>
+                                </div>
+
+                                <h3>PetShop</h3>
+                            </div>
+
+                            <p>
+                                Rações, acessórios,<br>
+                                brinquedos e muito mais.
+                            </p>
+
+                            <a href="#petshop">
+                                Ver mais ➜
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- --------------- VETERINARY-CLINIC CARD ---------------- -->
+                    <article class="service-card veterinary-clinic">
+                        
+                        <img draggable="false" 
+                        loading="lazy" 
+                        class="veterinary-clinic-background" 
+                        src="./src/assets/images/our-services/veterinary-clinic-background.png" alt="">
+
+                        <img draggable="false" 
+                        loading="lazy" 
+                        class="veterinary-clinic-cat" 
+                        src="./src/assets/images/our-services/veterinary-clinic-cat.webp" alt="">
+
+                        <img draggable="false" 
+                        loading="lazy" 
+                        class="veterinary-clinic-form" 
+                        src="./src/assets/images/our-services/veterinary-clinic-form.svg" alt="">
+
+
+                        <div class="service-card-content veterinary-clinic-content">
+                            <div class="service-card-title veterinary-clinic-title">
+
+                                <div class="service-card-icon veterinary-clinic-icon">
+                                    <i class="fa-solid fa-stethoscope" style="color: #8D90D8;" aria-hidden="true"></i>
+                                
+                                
+                                </div>
+
+                                    <h3>Clínica <br> veterinária</h3>
+                            </div>
+
+                                    <p>Consultas, vacinas <br>
+                                    e exames.</p>
+
+                                <a href="#agendar">
+                                    Ver mais ➜
+                                </a>
+                        </div>
+                   
+
+                    </article>
+                </div>
+
+                <!-- --------------- GROOMING CARD ---------------- -->
+                <div class="services-row services-row-bottom">
+                    <article class="service-card grooming">
+
+                        <img draggable="false"
+                        loading="lazy" 
+                        class="grooming-background" 
+                        src="./src/assets/images/our-services/grooming-background.png" alt="">
+
+                        <img draggable="false"
+                        loading="lazy" 
+                        class="grooming-dog" 
+                        src="./src/assets/images/our-services/grooming-dog.webp" alt="">
+
+                        <div class="service-card-content grooming-content">
+                            <div class="service-card-title">
+
+                                <div class="service-card-icon shower-icon">
+
+                                    <i class="fa-solid fa-shower fa-flip-horizontal" style="color: #eeaf4b;" aria-hidden="true"></i>
+
+                                </div>
+
+                                <h3>
+                                    Banho & <br> Tosa
+                                </h3>
+                            </div>
+
+                            <p>
+                                Seu pet limpo, cheiroso <br>
+                                e ainda mais feliz.
+                            </p>
+
+                            <a href="#agendar">
+                                Ver mais ➜
+                            </a>
+                        </div>
+
+
+
+                    </article>
+
+                    <!-- --------------- EXTRA-SERVICES CARD ---------------- -->
+                    <article class="service-card extra-services">
+
+                        <img draggable="false" 
+                        loading="lazy" 
+                        class="extra-services-background" 
+                        src="./src/assets/images/our-services/extra-services-background.png"
+                        alt="">
+
+                        <img draggable="false" 
+                        loading="lazy" 
+                        class="extra-services-cat-dog" 
+                        src="./src/assets/images/our-services/extra-services-cat-dog.webp"
+                        alt="">
+
+                        <div class="service-card-content extra-services-content">
+                            <div class="service-card-title">
+
+                                <div class="service-card-icon paws-icons">
+                                    <i class="fa-solid fa-paw" style="color: rgb(246, 120, 111);" aria-hidden="true"></i>
+
+                                </div>
+                                <h3>
+                                    Serviços <br>
+                                    Extras
+                                </h3>
+                            </div>
+
+                            <p>
+                                Hospedagem, <br>
+                                adestramento e muito mais.
+                            </p>
+
+                            <a href="#cuidados">
+                                Ver mais ➜
+                            </a>
+                        </div>
+
+                    </article>
+                </div>
+
+            <div class="services-banner">
+
+                <img draggable="false" 
+                loading="lazy" 
+                class="banner-background" 
+                src="./src/assets/images/our-services/banner-background.png" 
+                alt="">
+
+                
+                <div class="services-banner-content">
+                    <div class="service-banner-img-content">
+
+                        <img 
+                        draggable="false"
+                        loading="lazy"
+                        src="./src/assets/images/our-services/banner-cat-dog.webp"
+                        alt="Cachorro e gato lado a lado"
+                        class="banner-cat-dog"
+                        >
+                        
+                    </div>
+
+                    <div class="services-banner-main-content">
+
+                        <div class="service-banner-title">
+
+                            <h3>
+                                SEU PET MERECE <br>
+                                <span class="service-banner-highlight-title">O melhor!</span>
+                            </h3>
+                        </div>
+
+                        <p class="service-banner-description">
+                            Aqui, ele encontra toda a atenção, cuidado
+                            e carinho que precisa, sempre.
+                        </p>
+
+                        <a href="#cuidados" class="service-banner-button">
+                            Conheça mais sobre nós
+                            <span aria-hidden="true">→</span>
+                        </a>
+                        
+                    </div>
+
+                    <div class="services-banner-secondary-content">
+
+                        <div class="service-banner-benefits">
+
+                            <img 
+                            src="./src/assets/images/our-services/banner-benefits.svg" 
+                            alt=""
+                            loading="lazy"
+                            draggable="false"
+                            class="banner-benefits"
+                            ><ul class="service-banner-list-benefits">
+
+                                <li>
+                                    <span class="list-change-color">Equipe</span> especializada
+                                </li>
+                                
+                                <li>
+                                    <span class="list-change-color">Atendimento</span> humanizado
+                                </li>
+                                
+                                <li>
+                                    <span class="list-change-color">Ambiente</span> seguro e moderno
+                                </li>
+                                
+                                <li>
+                                    <span class="list-change-color">Produtos</span> de qualidade
+                                </li>
+                                
+                            </ul></div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="best-selling-products" id="petshop">
+        <div class="best-selling-products-header-container">
+
+            <div class="best-selling-products-header-paw paws-teal">
+                <i class="fa-solid fa-paw" style="color: rgb(41, 155, 149);" aria-hidden="true"></i>
+            </div>
+           
+            <div class="best-selling-products-header-title">
+                <h2>
+                    Conheça nossos produtos <span class="best-selling-products-highlight">mais</span> vendidos!
+                </h2>
+                <p>
+                    Tudo para cuidar, brincar e mimar quem você ama.
+                </p>
+            </div>
+        </div>
+
+        <div class="best-selling-products-nav">
+
+            <button class="btn-best-selling-products-nav">
+                <img 
+                src="./src/assets/images/icon/bowl.svg"
+                loading="lazy"
+                draggable="false"
+                alt="">
+                Ração e petiscos
+            </button>
+
+            <button class="btn-best-selling-products-nav">
+                <i class="fa-solid fa-bone" style="color: #15aca8;" aria-hidden="true"></i>
+                Brinquedos
+            </button>
+
+            <button class="btn-best-selling-products-nav">
+                <i class="fa-solid fa-house"
+                style="color: rgb(41, 155, 149);" aria-hidden="true"></i>
+                Camas e conforto
+            </button>
+
+            <button class="btn-best-selling-products-nav">
+                <img 
+                src="./src/assets/images/icon/harvest.svg"
+                loading="lazy"
+                draggable="false"
+                alt="">
+                Acessórios
+            </button>
+
+            
+            <a href="#petshop" class="see-all-products">Ver todos os produtos ➜</a>
+            
+        </div>
+
+        <div class="best-selling-products-cards-container">
+
+            <div class="best-selling-products-card">
+                <div class="best-selling-products-card-image ">
+                    <!-- class="best-selling-products-favorite" -->
+                    <button class="btn-best-selling-products-favorite heart-image">
+                        <i class="fa-regular fa-heart" style="color: rgb(41, 155, 149);" aria-hidden="true"></i>
+                    </button>
+
+                    <img 
+                    src="./src/assets/images/best-selling-products/pet-bed.webp"
+                    loading="lazy"
+                    draggable="false"
+                    class="best-selling-products-illustration" 
+                    alt="Cama pet redonda cinza">
+                </div>
+
+                <div class="best-selling-products-card-content">
+                    <div class="best-selling-products-card-text">
+                        <h4>
+                            Cama Pet Conforto
+                        </h4>
+                        <p>
+                            Maciez e aconchego para o seu pet descansar com tranquilidade.
+                        </p>
+                    </div>
+
+                    <div class="best-selling-products-card-action">
+                        <p class="best-selling-products-card-content-price">
+                            R$ 89,90
+                        </p>
+                        
+                        <button class="btn-best-selling-products-card">
+                            Adicionar ao carrinho
+                        </button>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="best-selling-products-card">
+                <div class="best-selling-products-card-image ">
+                    <button class="btn-best-selling-products-favorite heart-image">
+                        <i class="fa-regular fa-heart" style="color: rgb(41, 155, 149);" aria-hidden="true"></i>
+                    </button>
+
+                    <img 
+                    src="./src/assets/images/best-selling-products/pet-bed.webp"
+                    loading="lazy"
+                    draggable="false"
+                    class="best-selling-products-illustration" 
+                    alt="Cama pet redonda cinza">
+                </div>
+
+                <div class="best-selling-products-card-content">
+                    <div class="best-selling-products-card-text">
+                        <h4>
+                            Cama Pet Conforto
+                        </h4>
+                        <p>
+                            Maciez e aconchego para o seu pet descansar com tranquilidade.
+                        </p>
+                    </div>
+
+                    <div class="best-selling-products-card-action">
+                        <p class="best-selling-products-card-content-price">
+                            R$ 89,90
+                        </p>
+                        
+                        <button class="btn-best-selling-products-card">
+                            Adicionar ao carrinho
+                        </button>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="best-selling-products-card">
+                <div class="best-selling-products-card-image">
+                    <button class="btn-best-selling-products-favorite heart-image">
+                        <i class="fa-regular fa-heart" style="color: rgb(41, 155, 149);" aria-hidden="true"></i>
+                    </button>
+
+                    <img 
+                    src="./src/assets/images/best-selling-products/pet-bed.webp"
+                    loading="lazy"
+                    draggable="false"
+                    class="best-selling-products-illustration" 
+                    alt="Cama pet redonda cinza">
+                </div>
+
+                <div class="best-selling-products-card-content">
+                    <div class="best-selling-products-card-text">
+                        <h4>
+                            Cama Pet Conforto
+                        </h4>
+                        <p>
+                            Maciez e aconchego para o seu pet descansar com tranquilidade.
+                        </p>
+                    </div>
+
+                    <div class="best-selling-products-card-action">
+                        <p class="best-selling-products-card-content-price">
+                            R$ 89,90
+                        </p>
+                        
+                        <button class="btn-best-selling-products-card">
+                            Adicionar ao carrinho
+                        </button>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="best-selling-products-card">
+                <div class="best-selling-products-card-image ">
+                    <button class="btn-best-selling-products-favorite heart-image">
+                        <i class="fa-regular fa-heart" style="color: rgb(41, 155, 149);" aria-hidden="true"></i>
+                    </button>
+
+                    <img 
+                    src="./src/assets/images/best-selling-products/pet-bed.webp"
+                    loading="lazy"
+                    draggable="false"
+                    class="best-selling-products-illustration" 
+                    alt="Cama pet redonda cinza">
+                </div>
+
+                <div class="best-selling-products-card-content">
+                    <div class="best-selling-products-card-text">
+                        <h4>
+                            Cama Pet Conforto
+                        </h4>
+                        <p>
+                            Maciez e aconchego para o seu pet descansar com tranquilidade.
+                        </p>
+                    </div>
+
+                    <div class="best-selling-products-card-action">
+                        <p class="best-selling-products-card-content-price">
+                            R$ 89,90
+                        </p>
+                        
+                        <button class="btn-best-selling-products-card">
+                            Adicionar ao carrinho
+                        </button>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-showcase">
+            <div class="product-showcase-img">
+                <img 
+                src="./src/assets/images/best-selling-products/bandit-cat.webp" 
+                alt="Gato segurando um pacote de ração"
+                loading="lazy"
+                draggable="false"
+                class="bandit-cat"
+                >
+                
+            </div>
+
+            <div class="product-showcase-content">
+                <div class="highlight-phrase">
+
+                    <div class="three-strokes-form strokes-left">
+                        <img
+                        src="./src/assets/images/best-selling-products/three-strokes-form.svg"
+                        alt=""
+                        loading="lazy"
+                        draggable="false"
+                        >
+                    </div>
+
+                    <p>
+                        Cuidado que conquista
+                    </p>
+
+                    <div class="three-strokes-form strokes-right">
+                        <img
+                        src="./src/assets/images/best-selling-products/three-strokes-form.svg"
+                        alt=""
+                        loading="lazy"
+                        draggable="false"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="product-showcase-main-text">
+                    <h3>
+                        Seu pet vai <br>
+                        se <span class="product-showcase-main-text-highlight">apaixonar.</span>
+                    </h3>
+
+                    <p>
+                        Produtos tão irresistíveis que até eles <br>
+                        querem escolher!
+                    </p>
+                </div>
+
+                <div class="btn-see-all-products-container">
+                    <a href="#petshop">Ver todos os produtos</a>
+                </div>
+
+                <div class="product-showcase-little-phrase paws-icons">
+                    <i class="fa-solid fa-paw" style="color: #15ada8;" aria-hidden="true"></i>
+                    
+                    <p>Encontre o próximo favorito do seu pet</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="schedule-an-appointment" id="agendar">
+        
+        <form class="schedule-an-appointment-forms">
+            <!-- header -->
+
+            <div class="schedule-an-appointment-forms-header paws-icons-tittle">
+                <div>
+                    <i class="fa-solid fa-paw" 
+                    style="color: #299b95;" aria-hidden="true"></i>
+                </div>
+                <div class="schedule-an-appointment-forms-header-text">
+                    <h2>
+                        Agende uma consulta
+                    </h2>
+                    <p>
+                       Preencha os campos abaixo e escolha o melhor horário para o seu pet.
+                    </p>
+                </div>
+            </div>
+            
+            
+            <div class="schedule-an-appointment-form-fields">
+                <fieldset class="schedule-an-appointment-form-field">
+                    <legend>Nome do tutor</legend>
+                    
+                    <div class="input-container">
+                        <div class="icon-form">
+                            <i class="fa-solid fa-user"
+                            style="color: #299b95;" aria-hidden="true"></i>
+                        </div>
+
+                        <input
+                        type="text"
+                        placeholder="Digite seu nome"
+                        required
+                        >
+                   </div>
+                 </fieldset>
+
+                <fieldset class="schedule-an-appointment-form-field">
+                    <legend>Nome do pet</legend>
+
+                    <div class="input-container">
+                        <div class="icon-form">
+                            <i class="fa-solid fa-paw" 
+                            style="color: #299b95;" aria-hidden="true"></i>
+                        </div>
+                        
+                        <input
+                        type="text"
+                        placeholder="Digite o nome do seu pet"
+                        required
+                        >
+                    </div>
+                </fieldset>
+            </div>
+
+            <div class="animals-and-race">
+
+                <fieldset class="schedule-an-appointment-form-field">
+                    <legend>Animal</legend>
+                    
+                        <div class="input-container select-container">
+                        
+                            <select name="animal" id="animal" required>
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="cat">Gato</option>
+                                <option value="dog">Cachorro</option>
+                            </select>
+                        </div>
+
+                </fieldset>
+
+                <fieldset class="schedule-an-appointment-form-field">
+                    <legend>Raça</legend>
+
+
+                        <div class="input-container select-container">
+                        
+                            <select name="race" id="race" required disabled>
+                                <option value="" disabled selected>
+                                    Selecione primeiro o animal
+                                </option>
+                            </select>
+
+                        </div>
+             </div>
+
+             <div class="schedule-an-appointment-form-fields date-and-time">
+
+                <fieldset class="schedule-an-appointment-form-field">
+                    <legend>Data</legend>
+
+                    <div class="input-container select-container date-and-clock">
+
+                        <div class="icon-form">
+                            <i class="fa-solid fa-calendar"
+                            style="color: #299b95;" aria-hidden="true"></i>
+                        </div>
+
+                        <select name="date" id="date" required>
+                            <option value="" disabled selected>Selecione a data</option>
+                            </select>
+
+                        
+                    </div>
+                </fieldset>
+
+                <fieldset class="schedule-an-appointment-form-field">
+                    <legend>Horário</legend>
+
+                    <div class="input-container select-container date-and-clock">
+
+                        <div class="icon-form">
+                            <i class="fa-solid fa-clock"
+                            style="color: #299b95;" aria-hidden="true"></i>
+                        </div>
+
+                        <select name="time" id="time" required>
+                            <option value="" disabled selected>Selecione um horário</option>
+                            </select>
+
+                    </div>
+                    </fieldset>
+
+                <button type="submit">Agendar consulta →</button>
+                
+            </div>
+             
+        </form>
+
+        <!-- -------- Section Content ---------  -->
+
+        <div class="schedule-an-appointment-content-container">
+            
+            <div class="schedule-an-appointment-content-title">
+                <h3>
+                    <span>Cuidado e carinho</span> para quem faz parte da família.
+                </h3>
+                <p>
+                    Agende uma consulta e mantenha seu pet saudável.
+                </p>
+            </div>
+
+            <div class="schedule-an-appointment-content-benefits">
+                <div class="attentive-service">
+                    <img 
+                    src="./src/assets/images/icon/heart-with-paw.svg" 
+                    alt=""
+                    >
+
+                    <p>
+                        Atendimento cuidadoso
+                    </p>
+                </div>
+
+                <div class="specialized-professionals">
+                    <img 
+                    src="./src/assets/images/icon/doctor.svg"
+                    alt=""
+                    >
+
+                    <p>
+                        Profissionais especializados
+                    </p>
+                </div>
+
+                <div class="well-being">
+                    <img 
+                    src="./src/assets/images/icon/shield-with-paw.svg" 
+                    alt=""
+                    >
+
+                    <p>
+                        Bem estar em  
+                        primeiro lugar 
+                    </p>
+                </div>
+                
+            </div>
+
+            <div class="schedule-an-appointment-content-img">
+                    <!-- CAT-3D -->
+                    <div class="cat-3d" id="cat-3d" aria-hidden="true">
+                        <img
+                        src="./src/assets/images/schedule-an-appointment/dog-and-cat.webp"
+                        alt=""
+                        class="dog-and-cat cat-3d-fallback"
+                        >
+                    </div>
+
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="plans" id="planos">
+
+        <div class="plans-text-container">
+
+            <div class="plans-title">
+                <div>
+                    <i class="fa-solid fa-paw" 
+                    style="color: #299b95;" aria-hidden="true"></i>
+                </div>
+                
+                <h2>Planos RestTail</h2>
+            </div>
+
+            <p>Mais cuidado, do jeitinho que <br>
+              <span>seu pet</span> precisa</p>
+
+            <p class="plans-subtitle">Escolha o plano ideal para cuidar de quem faz parte da família</p>
+        </div>
+
+        <div class="plans-cards">
+
+            <!-- -------- ESSENTIAL -------- -->
+            <div class="shadow">
+                <div class="plans-card-information">
+
+                    <div>
+                        <h3>
+                            Essencial
+                        </h3>
+                        <p class="plans-card-phrase">
+                            O cuidado do dia <br>
+                            a dia
+                        </p>
+                    </div>
+                    
+                    <img src="./src/assets/images/plans/essential.svg" alt="">
+
+
+                    <div>
+                        <p class="plan-card-price">
+                            Grátis
+                        </p>
+                    </div>
+
+                </div>
+                    
+                <div class="teal-background">
+                    <div class="plans-card-benefits">
+                        <ul>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Acesso à loja</li>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Dicas de cuidado</li>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Favoritos do seu pet</li>
+                        </ul>
+
+                        <button>
+                            Começar agora <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- --------- WELL-BEING --------- -->
+            <div class="shadow plans-card-featured">
+                <div class="plans-card-information">
+                    
+                    <div>
+                        <p class="more-chosen">
+                            <i class="fa-solid fa-star" style="color: #fcc03e;" aria-hidden="true"></i> Mais escolhido!
+                        </p>
+
+                        <h3>
+                            Bem-Estar
+                        </h3>
+                        <p class="plans-card-phrase">
+                           Mais vantagens para o <br>
+                           seu melhor amigo
+                        </p>
+                    </div>
+
+                    <img src="./src/assets/images/plans/well-being.svg" alt="">
+
+                    <p class="plan-card-price">
+                        R$ 29,90 <span>/Mês</span>
+                    </p>
+                </div>
+
+                <div class="teal-background">
+                    <div class="plans-card-benefits">
+                        <ul>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Desconto em produtos</li>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Lembretes de descontos</li>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Ofertas exclusivas</li>
+                        </ul>
+
+                        <button style="background-color: var(--color-teal); color: white;">
+                            Escolher plano <i class="fa-solid fa-arrow-right" style="color: #ffffff;" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- -------- COMPLETE -------- -->
+            <div class="shadow">
+                <div class="plans-card-information">
+
+                    <div>
+                        <h3>
+                            Completo
+                        </h3>
+                        <p class="plans-card-phrase">
+                           Cuidado em todos <br>
+                           os momentos
+                        </p>
+                    </div>
+
+                    <img src="./src/assets/images/plans/complete.svg" alt="">
+
+                    <p class="plan-card-price">
+                        R$ 49,90 <span>/Mês</span>
+                    </p>
+                </div>
+
+                <div class="teal-background">
+                    <div class="plans-card-benefits">
+                        <ul>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Benefícios do Bem-Estar</li>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Prioridade nos agendamentos</li>
+                            <li><i class="fa-solid fa-circle-check" style="color: #54bfae;" aria-hidden="true"></i>Maiores descontos</li>
+                        </ul>
+
+                        <button>
+                            Escolher plano <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="more-care" id="cuidados">
+        <div class="more-care-tittle-container">
+            <h2>
+                Mais cuidados para o seu pet, <br>
+                <span>sempre!</span>
+            </h2>
+            <p class="more-care-sub-tittle">
+                Além da consulta e dos nossos planos, oferecemos outros serviços
+                para garantir o bem-estar e a qualidade de vida do seu pet em todas
+                as fases da vida
+            </p>
+        </div>
+
+        
+        
+        <div class="information-cards-container">
+            <img src="./src/assets/images/more-care/low-opacity-paw.svg" class="low-opacity-paw" alt="">
+
+            <div class="information-card">
+
+                <div class="information-card-icon vaccination">
+                    <img src="./src/assets/images/icon/vaccination.svg" alt="">
+                </div>
+
+                <div class="information-card-text">
+                    <h3>
+                        Vacinação
+                    </h3>
+                    <p>
+                        Proteção em todas as fases
+                        da vida, com vacinas seguras
+                        e de qualidade.
+                    </p>
+                </div>
+                
+                <a href="#agendar">
+                    <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>  Saiba mais
+                </a>
+            </div>
+            
+            <div class="information-card">
+                <div class="information-card-icon worming">
+                    <img src="./src/assets/images/icon/worming.svg" alt="">
+                </div>
+                <div class="information-card-text">
+                    <h3>
+                        Vermifugação
+                    </h3>
+                    <p>
+                        Previne doenças e mantém
+                        seu pet mais saudável e forte.
+                    </p>
+                </div>
+                <a href="#agendar">
+                    <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>  Saiba mais
+                </a>
+            </div>
+            
+            <div class="information-card">
+                <div class="information-card-icon care-grooming">
+                    <img src="./src/assets/images/icon/grooming.svg" alt="">
+                </div>
+                <div class="information-card-text">
+                    <h3>
+                        Banho e Tosa
+                    </h3>
+                    <p>
+                        Higiene, conforto e bem-estar
+                        com muito carinho e
+                        profissionalismo.
+                    </p>
+                </div>
+                <a href="#agendar">
+                    <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>  Saiba mais
+                </a>
+            </div>
+            
+            <div class="information-card">
+                <div class="information-card-icon laboratory-tests">
+                    <img src="./src/assets/images/icon/laboratory-tests.svg" alt="">
+                </div>
+                <div class="information-card-text">
+                    <h3>
+                        Exames laboratoriais
+                    </h3>
+                    <p>
+                        Diagnóstico rápido e preciso
+                        para cuidar da saúde do seu pet.
+                    </p>
+                </div>
+                <a href="#agendar">
+                    <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>  Saiba mais
+                </a>
+            </div>
+            
+            <div class="information-card">
+                <div class="information-card-icon veterinary-dentistry">
+                    <img src="./src/assets/images/icon/veterinary-dentistry.svg" alt="">
+                </div>
+                <div class="information-card-text">
+                    <h3>
+                        Odontologia Veterinária
+                    </h3>
+                    <p>
+                        Cuide do sorriso do seu pet
+                        e previna problemas futuros.
+                    </p>
+                </div>
+                <a href="#agendar">
+                    <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>  Saiba mais
+                </a>
+            </div>
+            
+            <div class="information-card">
+                <div class="information-card-icon surgeries">
+                    <img src="./src/assets/images/icon/surgeries.svg" alt="">
+                </div>
+                <div class="information-card-text">
+                    <h3>
+                        Cirurgias
+                    </h3>
+                    <p>
+                        Com estrutura completa e
+                        equipe especializada.
+                    </p>
+                </div>
+                <a href="#agendar">
+                    <i class="fa-solid fa-arrow-right" style="color: #299b95;" aria-hidden="true"></i>  Saiba mais
+                </a>
+            </div>
+            
+        </div>
+            
+        </section>
+
+        <footer id="contato">
+            
+            <div class="footer-content-container">
+                <div class="description">
+                    <img src="./src/assets/images/footer/reverse-color-logo.webp" alt="RestTail">
+                    <p class="footer-description">
+                        Cuidando de quem te faz sorrir.
+                        Aqui seu pet recebe todo o carinho
+                        e a atenção que merece.
+                    </p>
+                </div>
+
+
+                <div class="footer-navegation-container">
+
+                    <h2>Navegação</h2>
+
+                    <ul>
+                    
+                        <li>
+                            <a href="#inicio"><i class="fa-solid fa-chevron-right" style="color: #299b95;" aria-hidden="true"></i> Início</a>
+                        </li>
+                        <li>
+                            <a href="#agendar"><i class="fa-solid fa-chevron-right" style="color: #299b95;" aria-hidden="true"></i> Clínica</a>
+                        </li>
+                        <li>
+                            <a href="#petshop"><i class="fa-solid fa-chevron-right" style="color: #299b95;" aria-hidden="true"></i> Pet shop</a>
+                        </li>
+                        <li>
+                            <a href="#planos"><i class="fa-solid fa-chevron-right" style="color: #299b95;" aria-hidden="true"></i> Plano</a>
+                        </li>
+                        <li>
+                            <a href="#servicos"><i class="fa-solid fa-chevron-right" style="color: #299b95;" aria-hidden="true"></i> Serviços</a>
+                        </li>
+                        <li>
+                            <a href="#contato"><i class="fa-solid fa-chevron-right" style="color: #299b95;" aria-hidden="true"></i> Contato</a>
+                        </li>
+                
+                    </ul>
+                </div>
+
+                <div class="footer-contact-us-container">
+
+                    <h2>Fale Conosco</h2>
+
+                    <div class="footer-contact-us-item">
+                        <div class="footer-contact-us-item-icon">
+                            <i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+                            <h3>
+                                Endereço
+                            </h3>
+                            <p>
+                                Av. Exemplo, 123 - Centro
+                                São Paulo/SP - 00000-000
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="footer-contact-us-item">
+                        <div class="footer-contact-us-item-icon">
+                            <i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+                            <h3>
+                                Telefone
+                            </h3>
+                            <p>
+                                (11) 33333-3333
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="footer-contact-us-item">
+                        <div class="footer-contact-us-item-icon">
+                            <i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+                            <h3>
+                                E-mail
+                            </h3>
+                            <p>
+                                contato@resttail.com.br
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="footer-contact-us-item">
+                        <div class="footer-contact-us-item-icon">
+                            <i class="fa-solid fa-clock" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+                            <h3>
+                                Horário de Atendimento
+                            </h3>
+                            <p>
+                                Segunda a Sábado <br>
+                                08h às 20h
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="receive-news">
+                    <h2>Receba novidades</h2>
+                    <p>Fique por dentro de dicas, promoções
+                    e cuidados para o seu pet.</p>
+                    
+                    
+                    <div class="send-email-container">
+                        <i class="fa-regular fa-envelope" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                        <input class="send-email" type="text" placeholder="Seu e-mail aqui...">
+
+                        <button class="send-email-submit-button">
+                            <img src="./src/assets/images/icon/paper-plane.svg" alt="">
+                        </button>
+                    </div>
+                    
+                    <div class="line-teal"></div>
+
+                    <div class="follow-us">
+
+                        <p>
+                            Siga a gente nas redes sociais
+                        </p>
+
+                        <div class="follow-us-icons-container">
+
+                            <a href="#">
+                                <div class="follow-us-icon">
+                                    <i class="fa-brands fa-instagram" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                                </div>
+                            </a>
+                            <a href="">
+                                <div class="follow-us-icon">
+                                    <i class="fa-brands fa-facebook-f" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                                </div>
+                            </a>
+                            <a href="">
+                                <div class="follow-us-icon">
+                                    <i class="fa-brands fa-youtube" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                                </div>
+                            </a>
+
+                            <a href="">
+                                <div class="follow-us-icon">
+                                    <i class="fa-brands fa-tiktok" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
+                                </div>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-line"></div>
+
+                <div class="footer-copyright">
+                    <div>
+                        <p>© 2026 RestTail. Todos os direitos reservados.</p>
+                    </div>
+                    <div class="footer-politics">
+                        <a href="">
+                            <p>Política de Privacidade</p>
+                        </a>
+                        <a href="">
+                            <p class="terms-of-use">Termos de Uso</p>
+                        </a>
+                        <a href="">
+                            <p>LGPD</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <img src="./src/assets/images/footer/footer-bottom.svg" alt="" class="footer-bottom-teal">
+
+            <img src="./src/assets/images/more-care/low-opacity-paw.svg" alt="" class="footer-low-opacity-paw">
+
+            <img src="./src/assets/images/footer/footer-heart-paw.svg" alt="" class="footer-heart-paw">
+
+        </footer>
+        
+        <script 
+        src="https://cdn.jsdelivr.net/npm/choices.js@11.2.4/public/assets/scripts/choices.min.js">
+    </script>
+
+    <script 
+        src="./src/scripts/utils/custom-select.js">
+    </script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+    <script src="https://kit.fontawesome.com/f1811f0c51.js" crossorigin="anonymous"></script>
+    <script src="./src/scripts/utils/menu-toggle.js"></script>
+    <script src="./src/scripts/utils/main.js"></script>
+    <script src="./src/scripts/utils/motion.js"></script>
+
+</body>
+</html>

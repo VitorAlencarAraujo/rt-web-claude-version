@@ -1,0 +1,66 @@
+/* RestTail · movimento (fases 3 e 4). Só transform/opacity (translate, scale), curvas fortes, sem keyframes em UI interrompível. */
+:root{--rise:20px}
+
+/* ---- Abertura do hero: uma única sequência orquestrada ---- */
+.hero-title .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero-title .line>span{display:block;transition:translate 800ms var(--ease-out) var(--d,0ms)}
+.hero-title .line:nth-child(2)>span{--d:90ms}
+html.js:not(.is-ready) .hero-title .line>span{translate:0 105%}
+
+:is(.hero-welcome,.hero-subtitle,.hero-description,.hero-actions){
+  transition:opacity 600ms var(--ease-out) var(--d,0ms),translate 700ms var(--ease-out) var(--d,0ms)}
+.hero-welcome{--d:120ms}.hero-subtitle{--d:260ms}.hero-description{--d:340ms}.hero-actions{--d:420ms}
+html.js:not(.is-ready) :is(.hero-welcome,.hero-subtitle,.hero-description,.hero-actions){opacity:0;translate:0 var(--rise)}
+
+.hero-image>img,.hero-shape,.product-card,.hero-balls{
+  transition:opacity 700ms var(--ease-out) var(--d,0ms),translate 800ms var(--ease-out) var(--d,0ms),scale 700ms var(--ease-out) var(--d,0ms)}
+.hero-shape{--d:60ms}.hero-image>img{--d:150ms}.card-bowl{--d:520ms}.card-bone{--d:640ms}.card-collar{--d:760ms}.hero-balls{--d:700ms}
+html.js:not(.is-ready) :is(.hero-image>img,.hero-shape,.hero-balls){opacity:0;translate:0 28px}
+html.js:not(.is-ready) .product-card{opacity:0;translate:0 24px;scale:.9}
+
+/* ---- Revelação por scroll: só em grupos (serviços, produtos, planos), uma vez ---- */
+html.js [data-reveal]{opacity:0;translate:0 18px;
+  transition:opacity 520ms var(--ease-out) calc(var(--i,0)*70ms),translate 560ms var(--ease-out) calc(var(--i,0)*70ms),scale 560ms var(--ease-out) calc(var(--i,0)*70ms)}
+html.js .plans-card-featured[data-reveal]{scale:.96}
+html.js [data-reveal].is-in{opacity:1;translate:none;scale:none}
+
+/* ---- Pets dos cards reagem ao ponteiro (só mouse) ---- */
+.service-card img[class*="-dog"],.service-card img[class*="-cat"],.services-banner img[class*="-dog"]{
+  transform-origin:80% 100%;transition:translate 300ms var(--ease-out),scale 300ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){
+  .service-card:hover img[class*="-dog"],.service-card:hover img[class*="-cat"],
+  .services-banner:hover img[class*="-dog"]{scale:1.035}}
+
+/* ---- Menu mobile: transição em vez de display:none ---- */
+@media (max-width:1100px){
+  .menu{display:flex;visibility:hidden;opacity:0;translate:0 -8px;
+    transition:opacity 200ms var(--ease-out),translate 200ms var(--ease-out),visibility 0s 200ms}
+  .header.is-open .menu{visibility:visible;opacity:1;translate:0 0;transition-delay:0s}}
+
+/* ---- Header: acento por seção e linha ao rolar ---- */
+.menu a{transition:color var(--dur-ui) var(--ease-out)}
+.menu a.active{color:var(--section-accent,var(--color-action-primary))}
+.menu a.active::after{background-color:var(--section-accent,var(--color-action-primary))}
+.header{transition:box-shadow var(--dur-ui) var(--ease-out)}
+.header.is-scrolled{box-shadow:0 1px 0 rgb(16 61 82 / .1)}
+
+/* ---- Microinterações ---- */
+.btn-cart{position:relative}
+.cart-count{position:absolute;top:-7px;right:-7px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;
+  background:#FCC03E;color:var(--color-dark-blue-green);font:700 11px/18px var(--font-text);text-align:center}
+.btn-label{display:inline-block;transition:opacity 140ms ease,filter 140ms ease}
+.btn-label.is-swapping{opacity:0;filter:blur(2px)}
+.btn-best-selling-products-card.is-added{background-color:var(--color-dark-teal);border-color:var(--color-dark-teal)}
+.btn-best-selling-products-favorite{transition:transform var(--dur-press) var(--ease-out)}
+.btn-best-selling-products-favorite:active{transform:scale(.9)}
+.select-container .choices__list--dropdown{transform-origin:top;opacity:0;transform:translateY(-4px) scale(.98);
+  transition:opacity 160ms var(--ease-out),transform 160ms var(--ease-out),visibility 0s 160ms}
+.select-container .choices__list--dropdown.is-active{opacity:1;transform:none;transition-delay:0s}
+
+/* ---- Movimento reduzido: sem deslocamento, mantém só o fade ---- */
+@media (prefers-reduced-motion:reduce){
+  :is(.hero-title .line>span,.hero-welcome,.hero-subtitle,.hero-description,.hero-actions,.hero-image>img,.hero-shape,
+  .product-card,.hero-balls,[data-reveal]){translate:none!important;scale:none!important;transition:opacity 200ms linear!important}}
+
+/* Área de toque mínima do favorito */
+.btn-best-selling-products-favorite{display:grid;place-items:center;width:36px;height:36px;top:-6px;right:-6px}

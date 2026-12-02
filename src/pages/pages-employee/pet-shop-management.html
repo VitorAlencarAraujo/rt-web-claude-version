@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../styles/pages/style-petshop-employee.css">
+</head>
+<body>
+    <div class="employee-layout">
+        <aside class="employee-sidebar" aria-label="Navegação do funcionário">
+            
+            <img src="../../assets/images/hero/logo-full.jpg" class="brand" draggable="false" alt="RestTail — cuidado completo para quem você ama">
+            
+
+            <section class="employee-profile" aria-label="Perfil do funcionário">
+                <span class="profile-avatar" aria-hidden="true">NM</span>
+                <span class="profile-details">
+                    <span class="profile-name">Dr. Nicolas Massuda</span>
+                    <span class="profile-role">Médico Veterinário</span>
+                </span>
+            </section>
+
+            <nav class="employee-navigation" aria-label="Menu principal">
+                <a class="navigation-link" href="#tutores">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-user-group" 
+                        draggable="false" 
+                        loading="lazy" 
+                        alt="Icone tutores"
+                        style="color: #8abed1;"></i>
+                    </div>
+                        
+                    <span>Tutores</span>
+                </a>
+
+                <a class="navigation-link" href="#pets">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-shield-dog"
+                        loading="lazy"  
+                        draggable="false" 
+                        alt="Icone pets"
+                        style="color: #8abed1;"></i>
+                        
+                    </div>
+                        <span>Pets</span>
+                </a>
+
+                <a class="navigation-link" href="#agendamentos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-calendar" 
+                        style="color: #8abed1;"
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone agendamentos"></i>
+                    </div>
+                        <span>Agendamentos</span>
+                </a>
+
+                <a class="navigation-link" href="#atendimentos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-stethoscope" 
+                        style="color: #8abed1;"
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone atendimentos"></i>
+                    </div>
+                        <span>Atendimentos</span>
+                </a>
+
+                <a class="navigation-link" href="../pages-employee/chart.html">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-notes-medical"
+                        loading="lazy"  
+                        draggable="false" 
+                        alt="Icone prontuarios" 
+                        style="color: #8abed1;"></i>
+                    </div>
+                    <span>Prontuários</span>
+                </a>
+
+                <a class="navigation-link" href="../pages-employee/pet-shop-management.html">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-bag-shopping"  
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone petshop" 
+                        style="color: #8abed1;"></i>
+                    </div>
+                        <span>Pet Shop</span>
+                </a>
+
+                <a class="navigation-link" href="#servicos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-briefcase-medical" 
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone seviços"
+                        style="color: #8abed1;"></i>
+                    </div>
+                        <span>Serviços</span>
+                </a>
+
+                <a class="navigation-link" href="#planos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-circle-check" 
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone planos" 
+                        style="color: #8abed1;"></i>
+                    </div>
+                        <span>Planos</span>
+                </a>
+                
+                <a class="navigation-link" href="#configuracoes">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-gear" 
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone configurações"
+                        style="color: #8abed1;"></i>
+                    </div>
+                    <span>Configurações</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <main class="employee-content">
+            <header class="topbar">
+                <label class="global-search">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+                    <input type="search" placeholder="Buscar pet, tutor, prontuário..." aria-label="Buscar pet, tutor ou prontuário">
+                </label>
+                <div class="topbar-actions">
+                    <button class="user-pill" type="button">
+                        <span class="user-dot" aria-hidden="true"></span>
+                        Dr. Nicolas · Plantão Geral
+                    </button>
+                    <button class="icon-button notification-button" type="button" aria-label="Notificações">
+                        <i class="fa-regular fa-bell" 
+                        draggable="false" 
+                        alt="Icone notificações"
+                        style="color: #000;"></i>
+                        <span class="notification-dot" aria-hidden="true"></span>
+                    </button>
+                    <a href="#perfil" class="user-avatar" aria-label="Perfil de Dr. Nicolas">N</a>
+                </div>
+            </header>
+            <section class="pet-shop-dashboard" aria-label="Módulo comercial e almoxarifado">
+                <div class="dashboard-header">
+                    <div class="dashboard-copy">
+                        <span class="section-kicker">MÓDULO COMERCIAL &amp; ALMOXARIFADO</span>
+                        <h1>Pet Shop &amp; Farmácia Veterinária</h1>
+                        <p>Catálogo de produtos, medicamentos, controle de estoque e vendas integradas</p>
+                    </div>
+
+                    <div class="dashboard-actions">
+                        <button class="button-ghost" type="button">                    
+                            <span>PDV Rápido</span>
+                        </button>
+                        <button class="button-primary" type="button">
+                            <span class="button-icon" aria-hidden="true">＋</span>
+                            <span>Novo Produto</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="metrics-row" aria-label="Resumo financeiro e estoque">
+                    <article class="metric-card sales-card">
+                        <div class="metric-header">
+                            <div class="metric-title-wrap">
+                                   <i class="fa-regular fa-money-bill-1 metric-icon sales-icon" aria-hidden="true" draggable="false" style="color: #006b56;"></i>
+                                <span class="metric-label">VENDAS HOJE</span>
+                            </div>
+                        </div>
+                        <div class="metric-value">
+                            <span class="currency-symbol">R$</span>
+                            <span class="amount">1.840,00</span>
+                        </div>
+                        <p class="metric-footnote">Ticket médio R$ 80,00</p>
+                        <span class="items-subtext">23 pedidos</span>
+                    </article>
+
+                    <article class="metric-card alert-card">
+                        <div class="metric-header">
+                            <div class="metric-title-wrap">
+                                    <i class="fa-solid fa-triangle-exclamation metric-icon alert-icon" aria-hidden="true" draggable="false" style="color: #ba1a1a;"></i>
+                                <span class="metric-label">ALERTAS DE REPOSIÇÃO</span>
+                            </div>
+                        </div>
+                        <div class="metric-value">
+                            <span class="amount">06 itens</span>
+                            <span class="status-badge danger-badge">URGENTE</span>
+                        </div>
+                        <p class="metric-footnote">Abaixo da margem de segurança</p>
+                    </article>
+
+                    <article class="metric-card inventory-card">
+                        <div class="metric-header">
+                            <div class="metric-title-wrap">                                
+                                <i class="fa-solid fa-notes-medical metric-icon inventory-icon" aria-hidden="true" draggable="false" alt="recitas de antibioticos" style="color: #006b56;"></i>
+                                <span class="metric-label">RECEITAS &amp; ANTIBIÓTICOS</span>
+                            </div>
+                        </div>
+                        <div class="metric-value">
+                            <span class="amount">42<br>itens</span>
+                            <span class="status-badge success-badge">100% regulado</span>
+                        </div>
+                        <p class="metric-footnote">Conectado ao SIAPEGRO</p>
+                    </article>
+                </div>
+
+                <section class="product-inventory" aria-label="Catálogo de produtos">
+                    <div class="inventory-toolbar">
+                        <label class="product-search">
+                           <i class="fa-solid fa-magnifying-glass" aria-hidden="true" draggable="false" alt="Buscar"           style="color: #70787c;"></i>
+                            <input id="product-search" type="search" placeholder="Buscar por produto" aria-label="Buscar por produto">
+                        </label>
+
+                        <div class="inventory-filter">
+                            <button class="toolbar-button filter-toggle" type="button" aria-expanded="false" aria-controls="department-filter">
+                                <i class="fa-light fa-filter" aria-hidden="true" draggable="false" alt="Filtrar" style="color: #000000;"></i>
+                                <span>Filtrar</span>
+                                <span class="filter-chevron" aria-hidden="true">⌄</span>
+                            </button>
+                            <div class="department-filter" id="department-filter" hidden>
+                                <div class="filter-heading">                                 
+                                    <strong>Departamentos</strong>
+                                    <i class="fa-solid fa-sliders" aria-hidden="true" draggable="false" alt="Filtrar" style="color: #70787c;"></i>
+                                </div>
+                                <div class="filter-options" role="group" aria-label="Filtrar por departamento">
+                                    <button class="filter-option is-selected" type="button" data-category="all" aria-pressed="true">
+                                        <span class="filter-option-label"><i class="fa-solid fa-border-all" aria-hidden="true" draggable="false" alt="Todas as Categorias" style="color: #002018;"></i> Todas as Categorias</span>
+                                        <span class="filter-count">148</span>
+                                    </button>
+                                    <button class="filter-option" type="button" data-category="racao" aria-pressed="false">
+                                        <span class="filter-option-label"><i class="fa-solid fa-utensils" aria-hidden="true" draggable="false" alt="Ração &amp; Nutrição" style="color: #002018;"></i> Ração &amp; Nutrição</span>
+                                        <span class="filter-count">34</span>
+                                    </button>
+                                    <button class="filter-option" type="button" data-category="medicamentos" aria-pressed="false">
+                                        <span class="filter-option-label"><i class="fa-solid fa-syringe" aria-hidden="true" draggable="false" alt="Medicamentos &amp; Farmácia" style="color: #002018;"></i> Medicamentos &amp; Farmácia</span>
+                                        <span class="filter-count">42</span>
+                                    </button>
+                                    <button class="filter-option" type="button" data-category="higiene" aria-pressed="false">
+                                        <span class="filter-option-label"><i class="fa-solid fa-hands-bubbles" aria-hidden="true" draggable="false" alt="Higiene &amp; Cosmética" style="color: #002018;"></i> Higiene &amp; Cosmética</span>
+                                        <span class="filter-count">28</span>
+                                    </button>
+                                    <button class="filter-option" type="button" data-category="brinquedos" aria-pressed="false">
+                                        <span class="filter-option-label"><i class="fa-solid fa-bone" aria-hidden="true" draggable="false" alt="Brinquedos &amp; Estímulo" style="color: #002018;"></i> Brinquedos &amp; Estímulo</span>
+                                        <span class="filter-count">22</span>
+                                    </button>
+                                    <button class="filter-option" type="button" data-category="acessorios" aria-pressed="false">
+                                        <span class="filter-option-label"><i class="fa-solid fa-headphones" aria-hidden="true" draggable="false" alt="Acessórios &amp; Coleiras" style="color: #002018;"></i> Acessórios &amp; Coleiras</span>
+                                        <span class="filter-count">22</span>
+                                    </button>
+                                    <button class="filter-option low-stock-option" type="button" data-category="estoque-baixo" aria-pressed="false">
+                                        <span class="filter-option-label"><i class="fa-regular fa-circle-exclamation" aria-hidden="true" draggable="false" alt="Estoque Baixo / Repor" style="color: #ba1a1a;"></i> Estoque Baixo / Repor</span>
+                                        <span class="filter-count">6</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="toolbar-button sort-button" type="button"><i class="fa-solid fa-arrow-up-wide-short" aria-hidden="true" draggable="false" alt="ordernar por" style="color: #70787c;"></i> Ordenar por: <strong>Menor Estoque (Críticos)</strong> <span aria-hidden="true">⌄</span></button>
+                        <button class="toolbar-button" type="button"><i class="fa-solid fa-barcode" aria-hidden="true" draggable="false" alt="Etiquetas" style="color: #001f17;"></i> Etiquetas</button>
+                        <button class="toolbar-button" type="button"><i class="fa-solid fa-list-check" aria-hidden="true" draggable="false" alt="Balanço" style="color: #001f17;"></i> Balanço</button>
+                    </div>
+
+                    <div class="product-table-scroll">
+                        <table class="product-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Produto &amp; SKU</th>
+                                    <th scope="col">Categoria</th>
+                                    <th scope="col">Preço<br>venda</th>
+                                    <th scope="col">Custo &amp;<br>margem</th>
+                                    <th scope="col">Estoque</th>
+                                    <th scope="col">Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody id="product-table-body">
+                                <tr data-category="racao" data-stock="normal">
+                                    <td><div class="product-name-cell"><i class="fa-solid fa-utensils product-type-icon" aria-hidden="true" draggable="false" alt="Ração" style="color: #134e5e;"></i><span><strong>Ração Premier Cães Adultos 15kg</strong><small>Marca: Premier Pet • SKU: RAQ-PREM-015</small></span></div></td>
+                                    <td><span class="product-category">Ração</span></td>
+                                    <td class="product-price">R$<br>320,00</td>
+                                    <td class="product-cost">Custo:<br>R$ 215,00<br><strong>+48,8% margem</strong></td>
+                                    <td class="product-stock"><strong>14 un</strong><small>Mín: 5 un</small></td>
+                                    <td class="product-actions"><button type="button" aria-label="Editar Ração Premier Cães Adultos 15kg"><i class="fa-solid fa-pen" aria-hidden="true"></i></button><button type="button" aria-label="Mais ações para Ração Premier Cães Adultos 15kg"><i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i></button></td>
+                                </tr>
+                                <tr data-category="medicamentos" data-stock="normal">
+                                    <td><div class="product-name-cell"><i class="fa-solid fa-pills product-type-icon" aria-hidden="true" draggable="false" alt="Medicamento" style="color: #134e5e;"></i><span><strong>Antipulgas Frontline Plus Cães</strong><small>Marca: Boehringer • SKU: MED-FRON-002</small></span></div></td>
+                                    <td><span class="product-category">Medicamentos</span></td>
+                                    <td class="product-price">R$<br>89,90</td>
+                                    <td class="product-cost">Custo:<br>R$ 52,00<br><strong>+72,8% margem</strong></td>
+                                    <td class="product-stock"><strong>28 un</strong><small>Mín: 10 un</small></td>
+                                    <td class="product-actions"><button type="button" aria-label="Editar Antipulgas Frontline Plus Cães"><i class="fa-solid fa-pen" aria-hidden="true"></i></button><button type="button" aria-label="Mais ações para Antipulgas Frontline Plus Cães"><i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i></button></td>
+                                </tr>
+                                <tr data-category="higiene" data-stock="normal">
+                                    <td><div class="product-name-cell"><i class="fa-solid fa-hands-bubbles product-type-icon" aria-hidden="true" draggable="false" alt="Higiene" style="color: #134e5e;"></i><span><strong>Shampoo Neutro Pelos Claros 500ml</strong><small>Marca: Pet Smack • SKU: HIG-SHAM-500</small></span></div></td>
+                                    <td><span class="product-category">Higiene</span></td>
+                                    <td class="product-price">R$<br>46,00</td>
+                                    <td class="product-cost">Custo:<br>R$ 22,50<br><strong>+104,4% margem</strong></td>
+                                    <td class="product-stock"><strong>8 un</strong><small>Mín: 6 un</small></td>
+                                    <td class="product-actions"><button type="button" aria-label="Editar Shampoo Neutro Pelos Claros 500ml"><i class="fa-solid fa-pen" aria-hidden="true"></i></button><button type="button" aria-label="Mais ações para Shampoo Neutro Pelos Claros 500ml"><i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i></button></td>
+                                </tr>
+                                <tr class="low-stock-row" data-category="brinquedos" data-stock="low">
+                                    <td><div class="product-name-cell"><i class="fa-solid fa-bone product-type-icon" aria-hidden="true" draggable="false" alt="Brinquedos" style="color: #134e5e;"></i><span><strong>Brinquedo Bola Interativa Macia</strong><small>Marca: Kong Pets • SKU: BRIN-BOLA-001</small></span></div></td>
+                                    <td><span class="product-category">Brinquedos</span></td>
+                                    <td class="product-price">R$<br>32,50</td>
+                                    <td class="product-cost">Custo:<br>R$ 14,00<br><strong>+132,1% margem</strong></td>
+                                    <td class="product-stock stock-critical"><strong>3 un</strong><small>ATENÇÃO</small></td>
+                                    <td class="product-actions"><button type="button" aria-label="Editar Brinquedo Bola Interativa Macia"><i class="fa-solid fa-pen" aria-hidden="true"></i></button><button type="button" aria-label="Mais ações para Brinquedo Bola Interativa Macia"><i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i></button></td>
+                                </tr>
+                                <tr data-category="acessorios" data-stock="normal">
+                                    <td><div class="product-name-cell"><i class="fa-solid fa-headphones product-type-icon" aria-hidden="true" draggable="false" alt="Acessórios" style="color: #134e5e;"></i><span><strong>Coleira Premium Ajustável Couro</strong><small>Marca: Zee.Dog • SKU: ACES-COLR-001</small></span></div></td>
+                                    <td><span class="product-category">Acessórios</span></td>
+                                    <td class="product-price">R$<br>78,00</td>
+                                    <td class="product-cost">Custo:<br>R$ 38,00<br><strong>+105,2% margem</strong></td>
+                                    <td class="product-stock"><strong>12 un</strong><small>Mín: 4 un</small></td>
+                                    <td class="product-actions"><button type="button" aria-label="Editar Coleira Premium Ajustável Couro"><i class="fa-solid fa-pen" aria-hidden="true"></i></button><button type="button" aria-label="Mais ações para Coleira Premium Ajustável Couro"><i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i></button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="product-table-footer">
+                        <span id="product-results">Mostrando 1 a 5 de 38 produtos cadastrados</span>
+                        <nav class="product-pagination" aria-label="Paginação dos produtos">
+                            <button type="button" aria-label="Página anterior" disabled>‹</button>
+                            <button class="is-current" type="button" aria-current="page">1</button>
+                            <button type="button">2</button>
+                            <button type="button">3</button>
+                            <span aria-hidden="true">…</span>
+                            <button type="button">8</button>
+                            <button type="button" aria-label="Próxima página">›</button>
+                        </nav>
+                    </div>
+                </section>
+                <section class="barcode-reader-banner" aria-label="Leitor de código de barras">
+                    <div class="barcode-reader-info">
+                        <span class="barcode-reader-icon" aria-hidden="true">
+                            <i class="fa-solid fa-qrcode"></i>
+                        </span>
+                        <div class="barcode-reader-copy">
+                            <h2><span class="barcode-status-dot" draggable="false" alt="leitor de código de barras" aria-hidden="true"></span>Leitor de Código de Barras Ativo</h2>
+                            <p>Bipe itens diretamente com leitor USB ou câmera do tablet para baixa instantânea no estoque.</p>
+                        </div>
+                    </div>
+                    <button class="scanner-open-button" type="button">
+                        <i class="fa-solid fa-camera" draggable="false" alt="Abrir Scanner" aria-hidden="true"></i>
+                        <span>Abrir Scanner</span>
+                    </button>
+                </section>
+            </section>
+        </main>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="https://kit.fontawesome.com/f1811f0c51.js" crossorigin="anonymous"></script>
+    <script src="../../scripts/utils/sidebar-animation.js"></script>
+    <script src="../../scripts/utils/pet-shop-employee.js"></script>
+</body>
+</html>

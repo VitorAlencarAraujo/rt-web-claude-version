@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../styles/pages/style-login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+
+    <title>Login | RestTail</title>
+</head>
+
+<body class="bg">
+
+    <main class="login-container">
+        <div class="bg-img-dog">
+            <img src="../assets/images/login/dog-golden.svg" alt="Cachorro do RestTail" draggable="false">
+        </div>
+        
+        <div class="bg-paws" aria-hidden="true">
+            <img src="../assets/images/login/paws.svg" alt="">
+        </div>
+
+
+        <section class="forms">
+
+            <img src="../assets/images/login/logo.svg" class="logo" alt="Logo RestTail" draggable="false">
+
+            <div class="welcome-title">
+                <h1>BEM</h1>
+                <img class="bone" src="../assets/images/login/bone.svg" alt="">
+                <h1>VINDO</h1>
+            </div>
+
+            <form action="#" method="post">
+                <div class="form-group">
+
+                    <label for="email"><i class="fa-solid fa-user" style="color: #174a5e;"></i>E-mail</label>
+
+                    <input type="email" id="email"name="email" placeholder="Digite seu e-mail" autocomplete="email" required>
+
+                </div>
+
+                <div class="form-group password-group">
+                    <label for="password"><i class="fa-solid fa-lock" style="color: #174a5e;"></i>Senha</label>
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Digite sua senha"
+                            autocomplete="new-password"
+                            required>
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            data-toggle-password="#password"
+                            aria-label="Mostrar senha"
+                            aria-pressed="false">
+                            <i class="eye-open"><i class="fa-solid fa-eye" style="color: #174a5e;"></i></i>
+                            <i class="eye-closed"><i class="fa-solid fa-eye-slash" style="color: #174a5e;"></i></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="forgot-password">
+                    <a href="./forgot.html">Esqueci minha senha</a>
+                </div>
+                <button type="submit" name="btn-login">Login</button>
+
+                <p class="register-link">Novo aqui?
+                    <a href="./register.html">Cadastre-se</a>
+                </p>
+            </form>
+        </section>
+    </main>
+    <script src="../scripts/utils/view-password.js"></script>
+    <script src="https://kit.fontawesome.com/f1811f0c51.js" crossorigin="anonymous"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+</body>
+</html>

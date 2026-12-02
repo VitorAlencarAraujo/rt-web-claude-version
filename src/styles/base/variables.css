@@ -1,0 +1,162 @@
+:root {
+    /* cores / colors */
+    --color-page-background: #f4f7f8;
+    --color-text-soft: #6c7f86;
+    --color-text-faint: #9aa8ad;
+    --color-border-subtle: #e7edf0;
+    --color-border-soft: #dfe8eb;
+    --color-surface-subtle: #f3f8f9;
+    --color-card-shadow: #103d521a;
+       
+    
+    --color-info-background: #299b951f;
+    --color-success: #0e8b78;
+    --color-warning: #d58f00;
+    --color-warning-background: #d58f001f;
+    --color-danger: #dc4f4c;
+    --color-danger-background: #dc4f4c1a;
+    --color-chart-grid: #103d521f;
+    --color-teal: #299B95;
+    --color-dark-teal:#238782;
+    --color-light-teal: #15ACA8;  
+
+    --color-dark-blue-green: #103D52;
+    --color-ocean-blue: #03142C;
+    --color-light-blue-gray: #83ACE7;
+
+    --color-petshop-muted: #7c8a90;
+    --color-petshop-success: #1ba38d;    
+    --color-soft: #ffe9e8;
+    --color-petshop-ink: #1a2d35;
+
+    --color-neutral-white: #ffffff;
+    --color-neutral-black: #000000;
+    --color-neutral-dark-gray: #666666;
+    --color-neutral-light-gray: #999999;
+
+
+   /* funcionais / functional*/
+   
+   /*texts  */
+    --color-text-body: var(--color-neutral-dark-gray);
+    --color-text-heading: var(--color-dark-blue-green);
+    
+   /*side bar  */
+    --color-sidebar-stand: #ebf5f6;
+    --color-sidebar-profile: #ffffff14;
+    --color-sidebar-fill: #ffffff1f;
+    --color-sidebar-select: #dff5f4;
+    --color-light-blue: #97cfe0;
+    --color-light-green: #daf4ec;
+    --color-sidebar-background: var(--color-dark-blue-green);
+    --color-info: var(--color-teal);
+    --color-dark-green: var(--color-dark-teal);
+    --color-chart-bar: var(--color-teal);
+    --color-chart-bar-active: var(--color-dark-blue-green);
+    
+
+
+    /* fundo / background */
+    --color-bg-primary: var(--color-neutral-white); 
+    --color-bg-secondary: var(--color-ocean-blue);
+
+   /* texto / text */
+    --color-text-primary: var(--color-dark-blue-green);
+    --color-text-secondary: var(--color-neutral-dark-gray);
+    --color-text-muted: var(--color-neutral-light-gray);
+    --color-text-clear: var(--color-light-blue-gray);
+    --color-text-inverse: var(--color-neutral-white);
+
+   /* interagivel / interactable */
+    --color-action-primary: var(--color-teal);
+    --color-action-hover: var(--color-dark-teal);
+
+    
+
+   /* borda / border */
+    --color-border-primary: var(--color-neutral-light-gray);
+
+
+   /* fontes / fonts */
+     --font-family-grandstander: "Grandstander", cursive;
+    --font-family-inter: "Inter", sans-serif;
+    --font-family-arial: Arial, sans-serif;
+    --font-family-league-spartan: "League Spartan", sans-serif;
+     --font-family-Luckiest-guy: "Luckiest Guy", cursive;
+
+   /*  tipografia / typhography */
+
+   /* tamanhos / sizes */
+    --font-size-12: clamp(0.6875rem, 0.8vw, 0.75rem);
+    --font-size-13: clamp(0.75rem, 1vw, 0.8rem);
+    --font-size-14: clamp(0.8125rem, 1.09vw, 0.875rem);
+    --font-size-16: clamp(0.875rem, 1.25vw, 1rem);
+    --font-size-18: clamp(1rem, 1.4vw, 1.125rem);
+    --font-size-24: clamp(1.25rem, 2vw, 1.6rem);
+    --font-size-54: clamp(2.25rem, 4.2vw, 3.375rem);
+    --font-size-143: clamp(4rem, 11.2vw, 8.96rem); 
+   
+
+   
+    --font-weight-regular: 400;
+    --font-weight-bold: 700;
+    --font-weight-black: 900;
+
+    --line-height-normal: 1.6;
+    --line-height-tight: 1;
+    --line-height-hero: 0.95;
+
+
+    /* funcionais / functional */
+
+    --font-family-body: var(--font-family-inter);
+    --font-family-heading: var(--font-family-league-spartan);
+
+    --font-size-body: var(--font-size-16);
+    --font-size-caption: var(--font-size-13);
+    --font-size-title: var(--font-size-24);
+    --font-size-subtitle: var(--font-size-18);
+    --font-size-subtitle: var(--font-size-54);
+    --font-size-hero: var(--font-size-143);
+
+    --font-weight-body: var(--font-weight-regular);
+    --font-weight-heading: var(--font-weight-bold);
+
+    --line-height-body: var(--line-height-normal);
+    --line-height-heading: var(--line-height-tight);
+
+
+    /* espaçamento / spacing */
+    --spacing-between-sections: clamp(2.5rem, 4.68vw, 3.75rem);
+    --spacing-1: 4px;
+    --spacing-2: 8px;
+    --spacing-3: clamp(0.5rem, 0.78vw, 0.625rem);
+    --spacing-4: 20px;
+    --spacing-5: 32px;
+    --spacing-6: 38px;
+
+
+    /* funcionais / functional */
+
+    --spacing-component: var(--spacing-2);
+    --spacing-element: var(--spacing-3);
+    --spacing-section: var(--spacing-4);
+    --spacing-layout: var(--spacing-5);
+    --spacing-layout-large: var(--spacing-6);
+
+
+    /* bordas e arredondamento / borders and rounding */
+
+    --border-width-thin: 1px;
+    --border-width-medium: 2px;
+
+    --border-radius-small: 7px;
+    --border-radius-medium: 15px;
+    --border-radius-large: 50px;
+
+
+    /* layout*/
+
+    --layout-container-width: 1280px;
+    --layout-container-padding: max(clamp(1.25rem, 6.09vw, 4.875rem), calc((100% - var(--layout-container-width)) / 2 + 4.875rem));
+}

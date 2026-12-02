@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prontuário Médico Veterinário | RestTail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../src/styles/pages/style-charts-employee.css">
+</head>
+
+
+<body>
+    <div class="employee-layout">
+        <aside class="employee-sidebar" aria-label="Navegação do funcionário">
+            
+            <img src="../../assets/images/hero/logo-full.jpg" class="brand" draggable="false" alt="RestTail — cuidado completo para quem você ama">
+            
+
+            <section class="employee-profile" aria-label="Perfil do funcionário">
+                <span class="profile-avatar" aria-hidden="true">NM</span>
+                <span class="profile-details">
+                    <span class="profile-name">Dr. Nicolas Massuda</span>
+                    <span class="profile-role">Médico Veterinário</span>
+                </span>
+            </section>
+
+            <nav class="employee-navigation" aria-label="Menu principal">
+                <a class="navigation-link" href="#tutores">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-user-group" 
+                        draggable="false" 
+                        loading="lazy" 
+                        alt="Icone tutores"
+                        style="color: #8abed1;"></i>
+                    </div>
+                        
+                    <span>Tutores</span>
+                </a>
+
+                <a class="navigation-link" href="#pets">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-shield-dog"
+                        loading="lazy"  
+                        draggable="false" 
+                        alt="Icone pets"
+                        style="color: #8abed1;"></i>
+                        
+                    </div>
+                        <span>Pets</span>
+                </a>
+
+                <a class="navigation-link" href="#agendamentos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-calendar" 
+                        style="color: #8abed1;"
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone agendamentos"></i>
+                    </div>
+                        <span>Agendamentos</span>
+                </a>
+
+                <a class="navigation-link" href="#atendimentos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-stethoscope" 
+                        style="color: #8abed1;"
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone atendimentos"></i>
+                    </div>
+                        <span>Atendimentos</span>
+                </a>
+
+                <a class="navigation-link" href="#prontuarios">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-notes-medical"
+                        loading="lazy"  
+                        draggable="false" 
+                        alt="Icone prontuarios" 
+                        style="color: #8abed1;"></i>
+                    </div>
+                    <span>Prontuários</span>
+                </a>
+
+                <a class="navigation-link" href="#pet-shop">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-bag-shopping"  
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone petshop" 
+                        style="color: #8abed1;"></i>
+                    </div>
+                        <span>Pet Shop</span>
+                </a>
+
+                <a class="navigation-link" href="#servicos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-briefcase-medical" 
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone seviços"
+                        style="color: #8abed1;"></i>
+                    </div>
+                        <span>Serviços</span>
+                </a>
+
+                <a class="navigation-link" href="#planos">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-circle-check" 
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone planos" 
+                        style="color: #8abed1;"></i>
+                    </div>
+                        <span>Planos</span>
+                </a>
+                
+                <a class="navigation-link" href="#configuracoes">
+                    <div class="icon-sidebar">
+                        <i class="fa-solid fa-gear" 
+                        loading="lazy" 
+                        draggable="false" 
+                        alt="Icone configurações"
+                        style="color: #8abed1;"></i>
+                    </div>
+                    <span>Configurações</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <main class="employee-content">
+            <header class="topbar">
+                <label class="global-search">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+                    <input type="search" placeholder="Buscar pet, tutor, prontuário..." aria-label="Buscar pet, tutor ou prontuário">
+                </label>
+                <div class="topbar-actions">
+                    <button class="user-pill" type="button">
+                        <span class="user-dot" aria-hidden="true"></span>
+                        Dr. Nicolas · Plantão Geral
+                    </button>
+                    <button class="icon-button notification-button" type="button" aria-label="Notificações">
+                        <i class="fa-regular fa-bell" 
+                        draggable="false" 
+                        alt="Icone notificações"
+                        style="color: #000;"></i>
+                        <span class="notification-dot" aria-hidden="true"></span>
+                    </button>
+                    <a href="#perfil" class="user-avatar" aria-label="Perfil de Dr. Nicolas">N</a>
+                </div>
+            </header>
+
+            <div class="page-content" id="prontuarios">
+                <nav class="breadcrumbs" aria-label="Você está em">
+                    <a href="#pets">Pets</a><span aria-hidden="true">›</span>
+                    <a href="#cachorros">Cachorros</a><span aria-hidden="true">›</span>
+                    <span>Thor (PRT-2024-0089)</span>
+                </nav>
+
+                <section class="page-heading">
+                    <div>
+                        <div class="heading-title">
+                            <h1>Prontuário Médico Veterinário</h1>
+                            <span class="status-badge status-active">Ativo</span>
+                        </div>
+                        <p>Histórico consolidado, prescrições, reabilitações e dados clínicos do paciente.</p>
+                    </div>
+                    <span class="last-updated"> Última atualização: 11/05/2024 às 14:32</span>
+                </section>
+
+                <section class="patient-card" id="pet-detalhes" aria-label="Resumo do paciente">
+                    <div class="patient-main">
+                        <div class="patient-photo">
+                            <img src="../../assets/images/login/dog.png" draggable="false" alt="Thor, cachorro da raça Bulldog">
+                            <span>CANINO</span>
+                        </div>
+                        <div class="patient-details">
+                            <h2>Thor <span>Canis familiaris</span></h2>
+                            <p><strong>Cachorro</strong> · Bulldog · Macho · 3 anos · 15 kg</p>
+                            <p class="patient-meta">Tutor: <strong>João Martins</strong> <span>•</span> CPF: 123.***.***-10 <span>•</span> ID: PRT-2024-0089</p>
+                            <div class="patient-tags">
+                                <span class="status-badge status-danger">Alergia a Dipirona</span>
+                                <span class="status-badge status-success">Plano Premium Ativo</span>
+                                <span class="status-badge status-info">Sangue: DEA 1.1 Negativo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="patient-actions">
+                        <button class="button button-primary" type="button"><span aria-hidden="true">＋</span> Novo Atendimento</button>
+                        <button class="button button-secondary" type="button">
+                            <i class="fa-regular fa-file-pdf" 
+                            draggable="false" 
+                            alt="Icone PDF"
+                            style="color: #000000;"></i>
+                            Ver/Emitir Prontuário em PDF
+                        </button>
+                    </div>
+                </section>
+
+                <section class="metrics-grid" aria-label="Resumo clínico">
+                    <article class="metric-card">
+                        <span class="metric-label">Total consultas</span>
+                        <strong>14</strong>
+                        <span class="metric-note status-success-text">↑ 2 desde 12/23</span>
+                    </article>
+                    <article class="metric-card">
+                        <span class="metric-label">Vacinas aplicadas</span>
+                        <strong>08</strong>
+                        <span class="metric-note status-success-text">Todas em dia</span>
+                    </article>
+                    <article class="metric-card">
+                        <span class="metric-label">Exames cadastrados</span>
+                        <strong>05</strong>
+                        <span class="metric-note">Hemograma · Raio-X</span>
+                    </article>
+                    <article class="metric-card next-vaccine">
+                        <span class="metric-label">Próxima vacina</span>
+                        <strong>11/01/2025</strong>
+                        <span class="metric-note status-warning-text">Reforço V10 · Raiva</span>
+                    </article>
+                </section>
+
+                <section class="record-section" id="historico-clinico" aria-label="Histórico clínico">
+                    <div class="record-toolbar">
+                        <div class="record-tabs" role="tablist" aria-label="Seções do prontuário">
+                            <button class="record-tab is-selected" type="button" role="tab" aria-selected="true">Histórico Clínico</button>
+                            <button class="record-tab" type="button" role="tab" aria-selected="false">Atendimentos</button>
+                            <button class="record-tab" type="button" role="tab" aria-selected="false">Prescrições &amp; Receitas</button>
+                            <button class="record-tab" type="button" role="tab" aria-selected="false">Exames &amp; Laudos</button>
+                        </div>
+                        <div class="record-filters">
+                            <label class="filter-search">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+                                <input type="search" placeholder="Filtrar eventos..." aria-label="Filtrar eventos do prontuário">
+                            </label>
+                            <button class="status-filter" type="button">Todos <span aria-hidden="true">⌄</span></button>
+                        </div>
+                    </div>
+
+                    <div class="table-scroll">
+                        <table class="medical-history">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Data / Motivo</th>
+                                    <th scope="col">Tipo</th>
+                                    <th scope="col">Evolução e Conduta</th>
+                                    <th scope="col">Profissional</th>
+                                    <th scope="col">Anexos</th>
+                                    <th scope="col">Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr id="consulta-rotina">
+                                    <td><strong>11/05/2024</strong><span>10:15 · Rotina</span></td>
+                                    <td><span class="status-badge status-info">Consulta</span></td>
+                                    <td>Consulta de rotina anual, avaliação cardíaca e pesagem. Tudo em ordem.<small>FC: 92 bpm · Temp.: 38,5 °C · Mucosas rosadas</small></td>
+                                    <td><strong>Dr. Lucas</strong><span>CRMV-SP 12309</span></td>
+                                    <td><span class="attachment-tag">1 Laudo</span></td>
+                                    <td><a class="details-link" href="#consulta-rotina">Ver detalhes ›</a></td>
+                                </tr>
+                                <tr id="consulta-urgencia">
+                                    <td><strong>15/04/2024</strong><span>10:40 · Urgência</span></td>
+                                    <td><span class="status-badge status-danger">Consulta</span></td>
+                                    <td>Vômito e diarreia após ingestão acidental de alimento inadequado. Apresentou melhora após o protocolo.<small>Alimentação leve, reidratação e probióticos.</small></td>
+                                    <td><strong>Dra. Amanda</strong><span>CRMV-SP 13414</span></td>
+                                    <td><span class="attachment-tag">Receita</span></td>
+                                    <td><a class="details-link" href="#consulta-urgencia">Ver detalhes ›</a></td>
+                                </tr>
+                                <tr id="vacina-prevencao">
+                                    <td><strong>11/01/2024</strong><span>09:00 · Preventivo</span></td>
+                                    <td><span class="status-badge status-success">Vacina</span></td>
+                                    <td>Aplicação da vacina múltipla V10 e Raiva anual. Sem intercorrências durante ou após o procedimento. Recomendado reforço no próximo ano.<small>Próximo reforço: janeiro/2025.</small></td>
+                                    <td><strong>Dr. Lucas</strong><span>CRMV-SP 12309</span></td>
+                                    <td><span class="attachment-tag">Carteirinha</span></td>
+                                    <td><a class="details-link" href="#vacina-prevencao">Ver detalhes ›</a></td>
+                                </tr>
+                                <tr id="procedimento-dentario">
+                                    <td><strong>20/11/2023</strong><span>08:20 · Cirúrgico</span></td>
+                                    <td><span class="status-badge status-warning">Procedimento</span></td>
+                                    <td>Limpeza de tártaro sob sedação leve. Recuperação excelente, sem necessidade de intervenção dentária.<small>Orientações de higiene oral entregues ao tutor.</small></td>
+                                    <td><strong>Dr. Nicolas</strong><span>CRMV-SP 53012</span></td>
+                                    <td><span class="attachment-tag">Relatório cirúrgico</span></td>
+                                    <td><a class="details-link" href="#procedimento-dentario">Ver detalhes ›</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="history-actions">
+                        <button class="button button-secondary" type="button">＋ Exportar dados (.csv)</button>
+                        <button class="button button-primary" type="button">＋ Ver histórico completo</button>
+                    </div>
+                </section>
+
+                <section class="clinical-grid" id="informacoes-clinicas" aria-label="Informações clínicas adicionais">
+                    <article class="clinical-card weight-card">
+                        <h2><i class="fa-solid fa-table-columns" draggable="false" alt="Icone tabelas" style="color: #003644;"></i>  Curva de Peso <span class="status-badge status-success">● 0,8 kg em 6m</span></h2>
+                        <p class="card-description">Faixa ideal recomendada: 30–34 kg</p>
+                        <div class="weight-chart" role="img" aria-label="Gráfico de peso: 30,2 kg em novembro, 31,8 kg em janeiro, 31,9 kg em abril e 32,4 kg em maio">
+                            <div class="chart-grid-lines"><span>34 kg</span><span>32 kg</span><span>30 kg</span></div>
+                            <div class="chart-bars">
+                                <div class="chart-point"><span>30,2</span><i style="--bar-height: 48%"></i><small>Nov</small></div>
+                                <div class="chart-point"><span>31,8</span><i style="--bar-height: 70%"></i><small>Jan</small></div>
+                                <div class="chart-point"><span>31,9</span><i style="--bar-height: 73%"></i><small>Abr</small></div>
+                                <div class="chart-point"><span>32,4</span><i class="is-current" style="--bar-height: 84%"></i><small>Mai</small></div>
+                            </div>
+                        </div>
+                        <p class="weight-status">Status ponderal: <strong>Eutrófico (Normal)</strong></p>
+                    </article>
+
+                    <article class="clinical-card medication-card" id="medicacoes">
+                        <h2><i class="fa-solid fa-capsules" draggable="false" alt="Icone comprimidos" style="color: #003644;"></i> Medicações em Uso</h2>
+                        <div class="medication-item">
+                            <div><strong>Bravecto 1000mg</strong><span>Antipulgas e carrapatos (trimestral)</span></div>
+                            <span class="status-badge status-success">Em dia</span>
+                            <small>Próx.: 10/08/2024</small>
+                        </div>
+                        <div class="medication-item">
+                            <div><strong>Condroton Plus</strong><span>Condroprotetor articular (uso contínuo)</span></div>
+                            <span>Uso contínuo</span>
+                        </div>
+                        <a class="add-medication" href="#medicacoes">＋ Prescrever nova medicação</a>
+                    </article>
+
+                    <article class="clinical-card notes-card" id="observacoes-tutor">
+                        <h2><i class="fa-solid fa-clipboard-list" draggable="false" alt="Icone anotações" style="color: #003644;"></i> Observações do Tutor <a href="#observacoes-tutor" aria-label="Editar observações"><i class="fa-solid fa-pencil" draggable="false" alt="Icone caneta" style="color: #003644;"></i></a></h2>
+                        <div class="tutor-note">
+                            <strong> Comportamento &amp; Manejo</strong>
+                            <p>Thor é extremamente dócil com pessoas e outros cães. Apresenta ansiedade leve ao medo de ruídos fortes como secador durante o banho. Utilizar petiscos durante a aproximação ao secador. Tutor prefere pelo curto no verão.</p>
+                            <span>Informado em: 10/05/2024 <strong>João M.</strong></span>
+                        </div>
+                    </article>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="https://kit.fontawesome.com/f1811f0c51.js" crossorigin="anonymous"></script>
+    <script src="../../scripts/utils/sidebar-animation.js"></script>
+</body>
+</html>
